@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apply for Internship</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link href="/asset/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- 🔹 Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand text-primary fw-bold" href="/">INTERNSHIPHUB</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active fw-semibold" href="/">Home</a></li>
+        <li class="nav-item"><a class="nav-link active fw-semibold" href="/explore">Explore</a></li>
+        <li class="nav-item"><a class="nav-link active fw-semibold" href="/contact">Contact</a></li>
+        <li class="nav-item"><a class="btn btn-primary ms-3" href="#">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 🔹 Apply Form -->
+<div class="container my-5">
+  <h2 class="mb-4">Apply for Internship</h2>
+
+  <div class="card">
+    <div class="card-body">
+      <form method="POST" action="/submit-application" enctype="multipart/form-data">
+        <!-- Name -->
+        <div class="mb-3">
+          <label for="name" class="form-label">Full Name</label>
+          <input type="text" class="form-control" id="name" name="name" placeholder="Enter your full name" required>
+        </div>
+
+        <!-- Email -->
+        <div class="mb-3">
+          <label for="email" class="form-label">Email Address</label>
+          <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email" required>
+        </div>
+
+        <!-- Internship Position -->
+        <div class="mb-3">
+          <label for="position" class="form-label">Internship Position</label>
+          <select class="form-select" id="position" name="position" required>
+            <option selected disabled>Select position</option>
+            <option>Marketing Intern</option>
+            <option>Software Development Intern</option>
+            <option>Legal Intern</option>
+            <option>Data Analysis Intern</option>
+            <option>Graphic Design Intern</option>
+            <option>Research Intern</option>
+            <option>Project Management Intern</option>
+          </select>
+        </div>
+
+        <!-- Resume Upload -->
+        <div class="mb-3">
+          <label for="resume" class="form-label">Upload Resume</label>
+          <input class="form-control" type="file" id="resume" name="resume" required>
+        </div>
+
+        <!-- Submit -->
+        <div class="d-flex justify-content-end">
+          <button type="submit" class="btn btn-primary">Submit Application</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
