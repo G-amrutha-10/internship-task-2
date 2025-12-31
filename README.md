@@ -82,7 +82,7 @@ internship-task2/
 │    └── css/
 │       └── style.css
 │
-├── dist/
+├── docs/
 │ ├── index.html
 │ ├── explore.html
 │ ├── viewall.html
